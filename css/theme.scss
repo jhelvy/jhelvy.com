@@ -608,12 +608,14 @@ img {
    default listing), project tiles, courses, and lab members. A white panel
    on a hairline border that takes the accent blue under the pointer. Cards
    that are a single link also press in slightly on click. Layout inside
-   each kind of card lives in css/projects.css, teaching.css, and lab.css. */
+   each kind of card lives in css/projects.css, teaching.css, lab.css, and
+   research.css. */
 
 div.quarto-post,
 #listing-projects .quarto-grid-item.card,
 .course-card,
-.person-card {
+.person-card,
+.highlight-card {
   background-color: #ffffff;
   border: 1px solid rgba(0, 0, 0, 0.1);
   border-radius: 4px;
@@ -625,7 +627,8 @@ div.quarto-post,
 div.quarto-post:hover,
 #listing-projects .quarto-grid-item.card:hover,
 .course-card:hover,
-.person-card:hover {
+.person-card:hover,
+.highlight-card:hover {
   border-color: $primary-color;
   box-shadow: 0 0 16px 1px rgba($blue, 0.22), 0 6px 16px rgba($blue, 0.16);
 }
