@@ -602,13 +602,23 @@ last_updated <- function() {
 make_media_list <- function() {
   media <- gsheet::gsheet2tbl(
     url = 'https://docs.google.com/spreadsheets/d/1xyzgW5h1rVkmtO1rduLsoNRF9vszwfFZPd72zrNmhmU/edit#gid=2088158801')
-  temp <- media %>% 
+  temp <- media %>%
     mutate(
-      date = format(date, format = "%b %d, %Y"), 
+      year = format(date, format = "%Y"),
+      date = format(date, format = "%b %d, %Y"),
       outlet = paste0("**", outlet, "**"),
       post = paste0("- ", date, " - ", outlet, ": ", post)
     )
-  return(paste(temp$post, collapse = "\n"))
+  # One ### heading per year, newest first, so each year is in the TOC.
+  # Explicit ids, since pandoc can't make one from a heading that's a number
+  years <- sort(unique(temp$year), decreasing = TRUE)
+  sections <- vapply(years, function(y) {
+    paste0(
+      "### ", y, " {#media-", y, "}\n\n",
+      paste(temp$post[temp$year == y], collapse = "\n")
+    )
+  }, character(1))
+  return(paste(sections, collapse = "\n\n"))
 }
 
 # Teaching page: build the collapsible "Past semesters" pill list for one
