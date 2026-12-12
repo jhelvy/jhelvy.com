@@ -1,0 +1,17 @@
+---
+format: html
+lightbox: true
+execute:
+  echo: false
+---
+
+```{r setup, include=FALSE}
+source(here::here("_common.R"))
+# No Google Scholar id for an op-ed, so match on the stub (the folder name)
+pub <- get_pubs() %>%
+    filter(stub == '2026-the-conversation')
+pub$summary <- FALSE
+```
+
+```{r child = here::here("research", "template.qmd")}
+```

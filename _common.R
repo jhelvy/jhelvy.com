@@ -313,6 +313,89 @@ make_pub_list <- function(pubs, category) {
     return(htmltools::HTML(paste(unlist(pub_list), collapse = "")))
 }
 
+# Research page: horizontal carousel of the pubs marked 1 in the sheet's
+# "highlight" column, newest first. Styled by css/research.css; the
+# prev / next arrows on either side are js/highlights.js.
+make_highlights <- function(pubs) {
+  x <- arrange(pubs[which(pubs$highlight == 1), ], desc(pub_date))
+  cards <- lapply(split(x, seq_len(nrow(x))), make_highlight)
+  nav_button <- function(dir, label, icon) {
+    tags$button(
+      type = "button", class = "highlights-arrow", `data-dir` = dir,
+      `aria-label` = label, title = label, make_icon(icon)
+    )
+  }
+  return(tagList(
+    div(
+      class = "highlights",
+      nav_button("prev", "Previous highlight", "fas fa-chevron-left"),
+      div(class = "highlights-track", cards),
+      nav_button("next", "Next highlight", "fas fa-chevron-right")
+    ),
+    tags$script(src = "js/highlights.js")
+  ))
+}
+
+# One card: key figure, journal & year, title, and the one or two sentence
+# finding from the sheet's "finding" column (the haiku stands in until a
+# pub has one). The figure and title go to the summary page if there is one.
+make_highlight <- function(pub) {
+  url <- if (pub$summary) pub$url_summary else pub$url_pub
+  target <- if (pub$summary) "_self" else "_blank"
+  finding <- pub[["finding"]]
+  if (is.null(finding) || is.na(finding)) {
+    finding <- paste(pub$haiku1, pub$haiku2, pub$haiku3, sep = " &#8226; ")
+  }
+  image <- NULL
+  if (isTRUE(pub$image)) {
+    image <- a(
+      class = "highlight-image", href = url, target = target,
+      img(
+        src = file.path("research", pub$stub, paste0(pub$stub, ".png")),
+        alt = paste("Key figure from", pub$title)
+      )
+    )
+  }
+  links <- c()
+  if (pub$summary) {
+    links <- c(links, as.character(icon_link(
+      icon = "fas fa-external-link-alt",
+      text = "Summary",
+      url  = pub$url_summary,
+      class = "icon-link-summary",
+      target = "_self"
+    )))
+  }
+  if (!is.na(pub$url_pub)) {
+    links <- c(links, as.character(icon_link(
+      icon = "fas fa-external-link-alt",
+      text = "View",
+      url  = pub$url_pub
+    )))
+  }
+  if (!is.na(pub$url_pdf)) {
+    links <- c(links, as.character(icon_link(
+      icon = "fa fa-file-pdf",
+      text = "PDF",
+      url  = pub$url_pdf
+    )))
+  }
+  return(tags$article(
+    class = "highlight-card",
+    image,
+    div(
+      class = "highlight-body",
+      div(class = "highlight-meta", paste(pub$journal, pub$year, sep = " · ")),
+      p(class = "highlight-title", a(href = url, target = target, pub$title)),
+      div(
+        class = "highlight-finding",
+        HTML(markdown::renderMarkdown(text = finding))
+      ),
+      div(class = "highlight-links", HTML(paste(links, collapse = "")))
+    )
+  ))
+}
+
 make_pub <- function(pub, index = NULL) {
   header <- FALSE
   altmetric <- make_altmetric(pub)

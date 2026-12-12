@@ -12,7 +12,9 @@ execute:
   echo: false
   message: false
   warning: false
-format: html 
+format:
+  html:
+    css: [css/research.css]
 toc: true
 toc-location: left
 ---
@@ -39,6 +41,13 @@ source("_common.R")
 
 # Get pubs from Google sheet
 pubs <- get_pubs()
+```
+
+## Highlights
+
+```{r}
+#| column: page-right
+make_highlights(pubs)
 ```
 
 <center>
@@ -71,6 +80,10 @@ pubs <- get_pubs()
 
 `r make_pub_list(pubs, "working")`
 
+## Commentary and Analysis
+
+`r make_pub_list(pubs, "oped")`
+
 ## Policy Briefs
 
 `r make_pub_list(pubs, "policy_brief")`
@@ -78,10 +91,6 @@ pubs <- get_pubs()
 ## Magazine Publications
 
 `r make_pub_list(pubs, "magazine")`
-
-## Commentary and Analysis
-
-`r make_pub_list(pubs, "oped")`
 
 ## Books and Book Chapters
 
