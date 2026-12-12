@@ -1,5 +1,5 @@
 /* Highlights carousel for research.qmd, built by make_highlights() in
-   _common.R; js/highlights.js runs the prev / next arrows. The card itself
+   _common.R; js/highlights.js runs the arrows and dots. The card itself
    (white panel, border, hover) is the site-wide card style in theme.scss;
    this is the layout. Colors are hard-coded here (plain CSS can't see
    theme.scss variables). */
@@ -29,7 +29,7 @@
   display: none;
 }
 
-/* Figure on the left, text on the right */
+/* Text on the left, figure on the right */
 .highlight-card {
   flex: 0 0 100%;
   scroll-snap-align: start;
@@ -43,10 +43,11 @@
    in shape, so each one is fit whole into that box. */
 .highlight-image {
   position: relative;
+  order: 2;
   display: block;
   min-height: 240px;
   background-color: #ffffff;
-  border-right: 1px solid rgba(0, 0, 0, 0.08);
+  border-left: 1px solid rgba(0, 0, 0, 0.08);
 }
 
 .highlight-image img {
@@ -125,10 +126,44 @@
   cursor: default;
 }
 
+/* A row of dots under the cards, one per highlight, with the current one
+   filled in; clicking a dot goes to that highlight */
+.highlights-dots {
+  grid-column: 2;
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-top: 0.25rem;
+}
+
+.highlights-dot {
+  width: 0.7rem;
+  height: 0.7rem;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background-color: rgba(84, 128, 167, 0.3);
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.highlights-dot:hover {
+  background-color: rgba(84, 128, 167, 0.6);
+}
+
+.highlights-dot.active {
+  background-color: #5480a7;
+  transform: scale(1.25);
+}
+
 /* Nothing to scroll (e.g. a single highlight): hide the arrows but keep
-   their columns, so the card stays where it was */
+   their columns, so the card stays where it was, and drop the dots */
 .highlights.no-scroll .highlights-arrow {
   visibility: hidden;
+}
+
+.highlights.no-scroll .highlights-dots {
+  display: none;
 }
 
 /* Phones: narrower arrows, and the figure goes back on top as a short
@@ -147,8 +182,9 @@
   }
 
   .highlight-image {
+    order: 0;
     min-height: 150px;
-    border-right: none;
+    border-left: none;
     border-bottom: 1px solid rgba(0, 0, 0, 0.08);
   }
 }

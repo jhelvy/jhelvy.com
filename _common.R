@@ -315,7 +315,7 @@ make_pub_list <- function(pubs, category) {
 
 # Research page: horizontal carousel of the pubs marked 1 in the sheet's
 # "highlight" column, newest first. Styled by css/research.css; the
-# prev / next arrows on either side are js/highlights.js.
+# prev / next arrows on either side and the dots below are js/highlights.js.
 make_highlights <- function(pubs) {
   x <- arrange(pubs[which(pubs$highlight == 1), ], desc(pub_date))
   cards <- lapply(split(x, seq_len(nrow(x))), make_highlight)
@@ -325,12 +325,21 @@ make_highlights <- function(pubs) {
       `aria-label` = label, title = label, make_icon(icon)
     )
   }
+  # One dot per card; data-index is the card's position, from 0
+  dots <- lapply(seq_len(nrow(x)), function(i) {
+    label <- paste("Go to highlight", i)
+    tags$button(
+      type = "button", class = "highlights-dot", `data-index` = i - 1,
+      `aria-label` = label, title = label
+    )
+  })
   return(tagList(
     div(
       class = "highlights",
       nav_button("prev", "Previous highlight", "fas fa-chevron-left"),
       div(class = "highlights-track", cards),
-      nav_button("next", "Next highlight", "fas fa-chevron-right")
+      nav_button("next", "Next highlight", "fas fa-chevron-right"),
+      div(class = "highlights-dots", dots)
     ),
     tags$script(src = "js/highlights.js")
   ))
