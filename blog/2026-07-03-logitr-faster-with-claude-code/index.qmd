@@ -1,5 +1,5 @@
 ---
-title: "Making {logitr} dramatically faster with Claude Code"
+title: "Making {logitr} dramatically faster with C++"
 description: |
   I'd been putting off adding a compiled backend to {logitr} for years because I knew it would take weeks of work. With Claude Code I did it in two days.
 date: '2026-07-03'

@@ -12,6 +12,14 @@ format: html
 echo: false
 ---
 
+::: {.callout-note}
+## Update (December 15, 2026)
+
+Many of the ideas in this post made their way into a talk I gave at [posit::conf(2026)](https://posit.co/conference/) in Houston, TX, also titled "The Unreasonable Effectiveness of Quarto". Here's the recording:
+
+{{< video https://www.youtube.com/watch?v=7A30QYjtkJo >}}
+:::
+
 ![](image169.png){fig-align="center" width="100%"}
 
 ```{r}
