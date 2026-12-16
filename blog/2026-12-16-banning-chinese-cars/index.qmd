@@ -1,0 +1,96 @@
+---
+title: "Banning Chinese cars won't make Detroit competitive"
+description: |
+  Our new Nature comment looks at how countries are responding to this year's oil crisis by importing, integrating, or isolating themselves from Chinese EVs. The US is the only country isolating, and Congress now wants to lock that in for 15 years.
+date: '2026-12-16'
+image: "fig-2-global-bev-production-sankey.png"
+categories:
+  - EV
+  - China
+  - policy
+format: html
+lightbox: true
+---
+
+Today, *Nature* published a comment I co-authored with [Hengrui Liu](https://www.linkedin.com/in/hengrui-liu-climate/), [Gang He](https://www.linkedin.com/in/hegang/), and [Elizabeth Wilson](https://www.linkedin.com/in/elizabeth-wilson-8896806/) titled ["How the oil crisis is reshaping the electric-vehicle transition"](https://www.nature.com/articles/d41586-026-04032-9). It looks at how countries have responded to this year's oil shock, and in particular how they've chosen to engage (or not) with China, which now makes three-quarters of the world's EVs.
+
+It also comes out the same week Congress is debating a [15-year ban on Chinese cars in the US](https://electrek.co/2026/12/10/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise/). In this post I'll briefly summarize the comment, share a couple additional figures that didn't make it into the final piece, and add some thoughts on the proposed ban.
+
+## Import, integrate, or isolate
+
+When the Strait of Hormuz closed in late February, petrol, diesel, and gas prices skyrocketed. In the 1970s, governments responded to oil shocks by cutting demand (via fuel economy standards and speed limits) and stockpiling oil (via strategic petroleum reserves). This time, consumers have another option: they can buy EVs.
+
+But for most of the world, buying EVs means buying from China (or partnering with Chinese firms). China produced 16 million EVs in 2025, about 20% more than its domestic market needed, and exported a record of more than 2.5 million of them. Meanwhile, domestic EV sales in China have slowed as subsidies were cut, leaving millions of surplus EVs available for export at reasonable prices, right as the oil crisis boosted demand everywhere else.
+
+In the comment, we group how countries are responding into three strategies:
+
+1. **Import**. Countries without a competitive auto industry (Australia, Uruguay, Argentina) import EVs, mostly from China, to cut oil dependence fast. Speed is the main advantage. The risk is depending on a small number of foreign suppliers for vehicles and batteries.
+2. **Integrate**. Countries with an established auto manufacturing base (the EU, Thailand, Brazil, Indonesia, Malaysia) combine access to Chinese EVs, investment, and supply chains with efforts to build up local manufacturing. That includes Chinese-owned plants in France and Hungary, joint ventures in Spain and Italy, contract manufacturing in Austria, and technology sharing in Germany. The benefits aren't automatic, though. Local assembly doesn't guarantee skilled jobs, local suppliers, or real technology transfer.
+3. **Isolate**. Countries that wall off their markets from Chinese EVs to protect domestic manufacturing. The United States is the clearest example (India has taken a similar path).
+
+The differences show up clearly in the sales data. EV sales rose 11% in China, 36% in Europe, and 74% in the rest of the world in the first half of 2026 compared to the first half of 2025. In the US, they fell 24%, mostly because of the loss of federal tax credits and other policy changes.
+
+![](ev-sales-h1-regions-dumbbell.png){fig-alt="Dumbbell chart of average monthly EV sales in the first half of 2025 versus the first half of 2026. Sales rose 11% in China, 36% in Europe, and 74% in the rest of the world, but fell 24% in the United States."}
+
+As we put it in the comment, US buyers are now "highly exposed to volatile oil prices but with little access to affordable EVs." Since the oil crisis started, Americans have mostly bought hybrids instead, which [reflects the vehicles and prices available to them](https://theconversation.com/americans-want-electric-cars-they-just-cant-find-them-293901).
+
+We close by arguing that EVs are the first major transportation technology to become directly competitive with the incumbent fossil fuel technology, so deployment now depends less on subsidies and more on industrial policy and trade. Each strategy has trade-offs, and many governments are moving toward what we call "conditional openness": allowing enough competition to keep clean technologies affordable while using access to their markets to attract investment and local jobs. Canada is a good example. It followed the US with a 100% tariff on Chinese EVs in 2024, then cut it to 6.1% with an annual import cap in January 2026.
+
+## Two more figures
+
+We made a a handful of figures while working on this piece that summarized some key trends, but ultimately didn't make it into the final version. Here are two that I think are worth sharing.
+
+The first figure showcases just how dominate Chinese battery electric vehicle (BEV) production is and the scale of BEV exports out of China. In the first eight months of 2026, China made 67% of the world's BEV exports (2.04 million of 3.06 million). Of those, 40% went to integrate countries, 19% went to import countries, and none went to the US. We estimate the remaining 41% were being stockpiled or were still in transport. For comparison, the US exported about 50,000 BEVs over the same period. **China exported nearly as many BEVs (2.04M) as the combined total of all domestically-produced BEV sales in the rest of the world (2.41M).**
+
+![](fig-2-global-bev-production-sankey.png){fig-alt="Sankey diagram of BEV production in the first eight months of 2026 by China, the United States, the EU, and the rest of the world, flowing to domestic sales or exports. China produced 6.46 million BEVs and exported 2.04 million, 0.81 million to integrate countries, 0.39 million to import countries, and an estimated 0.84 million stockpiled or in transport."}
+
+The second compares the change in BEV sales and production from the first half of 2025 to the first half of 2026 in a few countries following each strategy. Sales grew everywhere except the US, including in import countries like Australia (+100%) and integrate countries like Brazil (+192%).
+
+![](fig-3-ev-h1-change-dumbbell.png){fig-alt="Dumbbell chart of the percent change in BEV sales and production from the first half of 2025 to the first half of 2026. Sales rose in Germany, France, Thailand, Brazil, Australia, and Mexico but fell 24% in the United States. Production rose in Germany, France, and Thailand, fell 5% in Mexico, and fell 17% in the United States."}
+
+The production panel is the part I find most telling. The whole point of isolation is to protect domestic manufacturing. Yet US BEV production *fell* 17% (from 504,300 to 419,700), while production grew in Germany (+16%), France (+38%), and Thailand (+100%), all countries that are integrating with Chinese firms in some way.
+
+## The proposed ban on Chinese cars
+
+Last week, the House [passed a bill](https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html) that would ban the import, sale, or manufacture of Chinese cars in the US for 15 years. That includes cars made in the US by Chinese companies. The bill still has to [get through the Senate](https://www.bloomberg.com/news/articles/2026-12-11/plan-to-speed-chinese-car-ban-bill-hits-roadblock-in-us-senate), but it has bipartisan support as well as the backing of the lobby group representing Ford, GM, and Stellantis. In the language of our comment, it would lock the US into the "isolate" strategy for the next 15 years.
+
+In the comment we were fairly measured about where that leads:
+
+> "Without a credible strategy for improving affordability and technological competitiveness at home, restricting access to Chinese EVs or to EV supply chains risks slowing electrification while prolonging exposure to petroleum-market volatility."
+
+Here I can be a bit more blunt: The US has no such strategy. Over the past 18 months, [federal EV tax credits](https://www.cnbc.com/2025/07/10/trump-big-beautiful-bill-ends-7500-ev-tax-credit-time-to-buy-vehicle.html), [fuel economy standards](https://rollcall.com/2026/09/28/trump-administration-cuts-mileage-rules-for-cars-light-trucks/), and [California's waiver](https://www.nbcnews.com/politics/trump-administration/trump-signs-resolutions-blocking-californias-ev-rules-rcna212596) were all killed. Banning Chinese cars on top of that removes the last remaining source of pressure on Detroit to build anything other than bloated trucks and SUVs.
+
+Noah Smith wrote a great post this week asking ["What's the purpose of banning Chinese cars?"](https://www.noahpinion.blog/p/whats-the-purpose-of-banning-chinese), and I share a lot of his view. Noah is no free trader (he supports chip export controls and targeted tariffs on China), but he's unsettled by the ban. He acknowledges the real security risks of connected Chinese cars but argues they're manageable with audits and restrictions on Chinese software ([similar to how Tesla operates in China](https://china.ucsd.edu/_files/policy/21china_cowhey_managing-data-security_2025.pdf)). For most supporters, he argues, the ban is really about protecting the auto industry from competition (the bill's sponsors basically say so themselves - see some of [their quotes](#what-the-bills-sponsors-say) at the bottom of this post).
+
+He then looks at Europe, which has let in lots of Chinese EVs, to see what that competition actually did. What we find is that European automakers haven't been "vaporized." Europe still makes about as many cars as it buys and remained a net exporter of EVs through 2025. Where Europe did lose jobs was in auto *parts*. EVs need batteries, motors, and power electronics, and Europe buys most of those from China, so the losses landed on the suppliers that make parts for combustion engines.
+
+His alternative to a ban is to let Chinese cars in, but with domestic content requirements so that the battery cells, motors, and power electronics in any Chinese EV sold here are made in the US (plus a tariff to offset Chinese subsidies). Ford's battery plant in Michigan, built with help from CATL, is an early version of what that could look like. I think that's a far more sensible path than a ban, and it lines up with what we see integrate countries like Thailand and Brazil doing.
+
+UCSD's School of Global Policy and Strategy has a blueprint for this approach, which they're calling ["Selective Openness"](https://china.ucsd.edu/_files/21ccc-report_selective-openness_2026.pdf). It's a rather comprehensive set of analyses and policy recommendations that are vastly superior to the proposed ban.
+
+## Is a shorter ban any better?
+
+Not everyone who thinks 15 years is too long opposes a ban. [Nathaniel Horadam](https://www.linkedin.com/in/nathanielhoradam/) made a thoughtful case on LinkedIn for a five-year ban instead, and I [wrote a response](https://lnkd.in/p/gkpBHXEu) to his five points. Briefly, he argued that a five-year ban would give US automakers runway to scale up their next generation of products, that Japanese, Korean, German, and EV-only automakers (Tesla, Rivian) would keep competitive pressure on Detroit anyway, that China will never let its automakers transfer EV technology to US firms the way it compelled our automakers to do for market access, that EV technology will mature and slow down in the 2030s so we just need to preserve manufacturing capacity until then, and that whether Detroit "deserves" protection is irrelevant.
+
+Here's a summary of my response.
+
+First, I agree that a 15-year ban is ridiculous, but I don't see what a 5-year ban achieves either. Even if Chinese automakers stopped innovating and US automakers pushed hard for five years, I'm skeptical they'd catch up to where China's leaders are *today*. With well-directed, bipartisan, IRA-scale support that we could count on for more than a couple of years, maybe five years would be enough. Without it, expect incremental improvement.
+
+Second, Detroit has very few incentives left to deliver leading automotive technology. With fuel economy standards, California's waiver, and EV incentives all gone, competition from China is about the only reason left to do anything other than build bloated trucks and SUVs. A ban on that competition is a license to keep doing more of the same, and history gives us little reason to expect otherwise. If we ban Chinese EVs (including Chinese investment to partner and build here), I expect most of Detroit's revenue in five years will still come from bloated trucks and SUVs.
+
+Third, I mostly agree with Nathaniel on tech transfer, but for a different reason. Joint ventures have a weak track record of transferring technology, at least in China. Most Chinese automakers learned little from their foreign partners, and I doubt a JV requirement here would transfer much to US automakers. What China's JVs *did* produce was a highly competitive set of global parts suppliers, forced to upgrade to meet foreign standards, plus a skilled automotive workforce. So JVs here may not produce much immediate tech transfer, but they could bring Chinese suppliers to the US, upgrading the supply base for every automaker building EVs here, and train workers on more automated production lines. This is basically Noah's point about domestic content, and it's what the integrate countries in our comment are betting on.
+
+Fourth (and this is the most uncertain one), the idea seems to be that if we wait long enough, Chinese innovation will plateau and US automakers can catch up. That rarely happens in industries with complex supply chains and advanced manufacturing. And even if innovation does plateau in the 2030s, there will be no global markets left to compete for, since everyone else will already be partnering with or buying from Chinese automakers. It could just as easily go the other way, with Chinese battery innovation continuing to take off and the gap getting even wider. We have no idea what the 2030s will bring, so I wouldn't bank on China slowing down.
+
+Fifth, I agree that whether Detroit "deserves" protection is irrelevant. Detroit has disappointed time and again (not only their fault, as wild policy swings share the blame), but a strong auto sector is in the national interest, so we have to support the firms we have. I just have a different view of what helpful support looks like. Ripping up EV incentives and then blocking the main EV competitors doesn't make US firms more globally competitive. Lighting a fire under them to innovate, deploying federal resources where needed, and letting them form strategic partnerships with leading technology providers (from anywhere) would.
+
+**If US automakers shrink into global irrelevance, that's at least as much a national security concern as Chinese firms building cars in the US.**
+
+## What the bill's sponsors say {#what-the-bills-sponsors-say}
+
+Here's what the lead sponsors of the bill have said about why they want it. Notice how much of it is about jobs and the auto industry, and how little is about data or cybersecurity.
+
+- Sen. Bernie Moreno (R-OH) called Chinese cars ["an existential threat to America's auto industry"](https://www.moreno.senate.gov/newsroom/press-releases/moreno-applauds-house-passage-of-bipartisan-connected-vehicle-security-act/) and said ["We cannot allow China to do to our auto industry what it has done to so many other American industries."](https://www.slotkin.senate.gov/2026/12/03/slotkin-moreno-reach-bipartisan-bicameral-agreement-to-ban-chinese-vehicles-in-america/)
+- Sen. Elissa Slotkin (D-MI) said ["There are millions of jobs at stake"](https://www.slotkin.senate.gov/2026/12/03/slotkin-moreno-reach-bipartisan-bicameral-agreement-to-ban-chinese-vehicles-in-america/) and ["we must protect our national industrial base and our auto workers."](https://www.moreno.senate.gov/newsroom/press-releases/moreno-applauds-house-passage-of-bipartisan-connected-vehicle-security-act/)
+- Rep. Debbie Dingell (D-MI) pointed to Europe: ["Who would ever think Volkswagen would close auto plants in Germany? ... We cannot let them do that in the United States of America."](https://time.com/article/2026/12/10/us-house-china-chinese-electric-vehicle-cars-manufacturing-trade/) She also said we can't watch ["another generation of American communities lose their jobs."](https://www.wilx.com/2026/12/09/us-house-passes-michigan-lawmaker-led-bill-ban-chinese-cars-technology/)
+- Rep. John Moolenaar (R-MI) said that through subsidies the Chinese Communist Party ["has turned its auto industry into a weapon to make other countries dependent on China."](https://time.com/article/2026/12/10/us-house-china-chinese-electric-vehicle-cars-manufacturing-trade/)
