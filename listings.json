@@ -1,11 +1,8 @@
 [
   {
-    "listing": "/projects.html",
-    "items": []
-  },
-  {
     "listing": "/blog/index.html",
     "items": [
+      "/blog/2026-12-16-banning-chinese-cars/index.html",
       "/blog/2026-07-16-omb-grant-rule-comments/index.html",
       "/blog/2026-07-03-logitr-faster-with-claude-code/index.html",
       "/blog/2026-05-12-quarto-optimal-claude-output/index.html",
@@ -21,6 +18,10 @@
       "/blog/2021-05-04-expand-your-productivity-with-espanso/index.html",
       "/blog/2021-03-25-customizing-distill-with-htmltools-and-css/index.html"
     ]
+  },
+  {
+    "listing": "/projects.html",
+    "items": []
   },
   {
     "listing": "/research/index.html",
