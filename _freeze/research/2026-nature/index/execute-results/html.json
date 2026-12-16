@@ -1,0 +1,15 @@
+{
+  "hash": "1d080a251df2097388b937a476520cd3",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\nformat: html\nlightbox: true\nexecute:\n  echo: false\n---\n\n\n\n\n\n\n# How the oil crisis is reshaping the electric-vehicle transition\n\n\n::: {.cell}\n::: {.cell-output-display}\n\n```{=html}\n<aside>\n<center>\n<b>Haiku Summary</b>\n</center>\n</aside>\n```\n\n:::\n\n::: {.cell-output-display}\n\n```{=html}\n<div class=\"pub\">\n<div class=\"grid\">\n<div class=\"g-col-11\"> <p>Liu, Hengrui, He, G., <strong>Helveston, John P.</strong>, &amp; Wilson, E.J. (2026) “How the oil crisis is reshaping the electric-vehicle transition” <em>Nature</em>. 660, 988-991. DOI: <a href=\"https://doi.org/10.1038/d41586-026-04032-9\">10.1038/d41586-026-04032-9</a></p>\n </div>\n<div class=\"g-col-1\">  </div>\n</div>\n<a href=\"https://www.nature.com/articles/d41586-026-04032-9\" class=\"icon-link\" target=\"_blank\" rel=\"noopener\"><i class=\"fas fa-external-link-alt\"></i> View</a><a href=\"https://filedn.com/lYURdAnVcCykBHec07i0c6j/papers/2026-Liu-et-al-Nature.pdf\" class=\"icon-link\" target=\"_blank\" rel=\"noopener\"><i class=\"fa fa-file-pdf\"></i> PDF</a><a href=\"https://filedn.com/lYURdAnVcCykBHec07i0c6j/papers/2026-Liu-et-al-Nature-SI.pdf\" class=\"icon-link\" target=\"_blank\" rel=\"noopener\"><i class=\"fas fa-external-link-alt\"></i> SI</a><button type=\"button\" class=\"icon-link cite-button\" title=\"Cite this\" data-cite=\"{&quot;Citation&quot;:&quot;Liu, Hengrui, He, G., Helveston, John P., &amp;amp; Wilson, E.J. (2026) \\&quot;How the oil crisis is reshaping the electric-vehicle transition\\&quot; Nature. 660, 988-991. https://doi.org/10.1038/d41586-026-04032-9&quot;}\"><i class=\"fas fa-quote-left\"></i> Cite</button>\n</div>\n```\n\n:::\n:::\n\n\n`<aside>\n<center>\n<b>Key Figure</b>\n</center>\n</aside>`{=html}\n\n\n::: {.cell .fig-column-margin layout-align=\"center\"}\n::: {.cell-output-display}\n![](2026-nature.png){fig-align='center' width=600}\n:::\n:::\n\n\n**Abstract**:\n\nNA\n\n**Bibtex**:\n\n```bibtex\nNA\n```\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
