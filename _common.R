@@ -428,11 +428,22 @@ make_pub <- function(pub, index = NULL) {
   )))
 }
 
+# Altmetric donut for any pub with a DOI, or failing that a publication URL
+# (Altmetric's data-uri lookup). data-hide-no-mentions hides the badge when
+# Altmetric has no mentions, so pubs it doesn't track show nothing.
 make_altmetric <- function(pub) {
   altmetric <- ""
-  if (pub$category == 'peer_reviewed') {
-    altmetric <- glue::glue('<div data-badge-type="donut" data-doi="{pub$doi}" data-hide-no-mentions="true" class="altmetric-embed"></div>')
+  if (!is.na(pub$doi)) {
+    id <- glue::glue('data-doi="{pub$doi}"')
+  } else if (!is.na(pub$url_pub) && str_detect(pub$url_pub, "arxiv\\.org/abs/")) {
+    arxiv_id <- str_remove(str_extract(pub$url_pub, "arxiv\\.org/abs/[^?#]+"), "arxiv\\.org/abs/")
+    id <- glue::glue('data-arxiv-id="{arxiv_id}"')
+  } else if (!is.na(pub$url_pub)) {
+    id <- glue::glue('data-uri="{pub$url_pub}"')
+  } else {
+    return(altmetric)
   }
+  altmetric <- glue::glue('<div data-badge-type="donut" {id} data-hide-no-mentions="true" class="altmetric-embed"></div>')
   return(altmetric)
 }
 
@@ -532,6 +543,15 @@ make_icons <- function(pub) {
       icon = "fas fa-external-link-alt",
       text = pub$other_label,
       url  = pub$url_other
+    )))
+  }
+  # Optional second "other" link (url_other2 / other2_label columns)
+  url_other2 <- pub[["url_other2"]]
+  if (!is.null(url_other2) && !is.na(url_other2)) {
+    html <- c(html, as.character(icon_link(
+      icon = "fas fa-external-link-alt",
+      text = pub$other2_label,
+      url  = url_other2
     )))
   }
   if (!is.na(pub$url_rg)) {
