@@ -3,7 +3,6 @@ title: "What I did with 3.8B tokens in 2026"
 description: |
   A quick summary of my year in Claude code.
 date: '2026-12-20'
-draft: true
 categories:
   - R
   - data
@@ -453,3 +452,9 @@ A few more everyday comparisons:
 - The average American shower [uses about `r shower_gal` gallons](https://home-water-works.org/indoor-use/showers), so my year of tokens used about as much water as `r round(env[["liters"]] / 3.785 / shower_gal)` showers. 
 - The EPA counts `r kwh_per_gal_gas` kWh as the [equivalent of one gallon of gasoline](https://www.energy.gov/cmei/vehicles/articles/fotw-1373-december-16-2024-efficiency-evs-model-year-2024-ranges-53-140-mpge), so `r scales::comma(env[["kwh"]], accuracy = 10)` kWh is about `r round(env[["kwh"]] / kwh_per_gal_gas)` gallons of gas, or roughly `r scales::comma(env[["kwh"]] / kwh_per_gal_gas * car_mpg, accuracy = 10)` miles in a typical car. 
 - A typical gas car [emits about 400 grams of CO2 per mile](https://www.epa.gov/greenvehicles/greenhouse-gas-emissions-typical-passenger-vehicle), so my `r scales::comma(env[["kg_co2"]], accuracy = 10)` kg of CO2 is about the same as driving `r scales::comma(env[["kg_co2"]] / car_kg_co2_per_mile, accuracy = 10)` miles. That's about one road trip from DC to Boston.
+
+## Final thoughts
+
+After doing this quick analysis, I've had a hard time trying to comprehend the magnitude of the amount of tokens I used this year. The headline number (`r fmt_b(year_central$total, 1)` tokens) probably sounds enormous to some, but to others (like Wes McKinney) it might be tiny in comparison. 
+
+What I have learned though is that I probably won't be working without these tools ever again. It's hard to say whether or not I was "more productive" this year, but I can definitely say that I have been extremely effective at using these tools to eliminate a lot of nonsense / tedious work and focus on higher-level ideas and just do stuff. Like everyone else, I'm struggling to understand the implications of this shift in how we will all be working, especially what it means for my students and academic research in general. But I can say that 2026 was a pretty amazing year in terms of the kinds of projects I was able to tackle using agentic workflows. 
