@@ -1,0 +1,11 @@
+model,input,cache_write_5m,cache_write_1h,cache_read,output,retrieved
+claude-fable-5-1,10,12.5,20,0.25,50,2026-12-20
+claude-opus-5-5,4,5,8,0.2,20,2026-12-20
+claude-opus-5,5,6.25,10,0.5,25,2026-12-20
+claude-opus-4-6,5,6.25,10,0.5,25,2026-12-20
+claude-opus-4-5,5,6.25,10,0.5,25,2026-12-20
+claude-sonnet-5-5,2,2.5,4,0.1,10,2026-12-20
+claude-sonnet-4-6,3,3.75,6,0.3,15,2026-12-20
+claude-sonnet-4-5,3,3.75,6,0.3,15,2026-12-20
+claude-haiku-5-5,0.1,0.125,0.2,0.01,0.5,2026-12-20
+claude-haiku-4-5,1,1.25,2,0.1,5,2026-12-20
