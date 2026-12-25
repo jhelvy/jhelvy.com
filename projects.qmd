@@ -25,12 +25,12 @@ listing:
     - title: logitr
       path: https://jhelvy.github.io/logitr/
       image: images/hex/logitr.png
-      categories: [R, Software]
+      categories: [R, R Package, Software]
       description: R package for fast estimation of multinomial and mixed logit models with preference space and willingness to pay space utility parameterizations.
     - title: cbcTools
       path: https://jhelvy.github.io/cbcTools/
       image: images/hex/cbcTools.png
-      categories: [R, Software]
+      categories: [R, R Package, Software]
       description: R package with tools for designing choice based conjoint (cbc) survey experiments and conducting power analyses.
     - title: earmark
       path: https://earmark-dev.github.io/earmark/
@@ -45,18 +45,23 @@ listing:
     - title: surveydown
       path: https://surveydown.org/
       image: images/hex/surveydown.png
-      categories: [R, Software]
+      categories: [R, R Package, Software]
       description: R package for generating markdown-based surveys using Quarto shiny documents.
     - title: renderthis
       path: https://jhelvy.github.io/renderthis/
       image: images/hex/renderthis.png
-      categories: [R, Software]
+      categories: [R, R Package, Software]
       description: "R package for rendering slides and other media into different formats, including html, pdf, png, gif, pptx, and mp4."
     - title: charts
       path: https://www.jhelvy.com/charts
       image: images/charts.png
       categories: [R, Data Viz]
       description: Bunch of reproducible charts. All data and source code are available at https://github.com/jhelvy/charts
+    - title: Open Vehicle Specs
+      path: https://jhelvy.github.io/ovs/
+      image: images/hex/ovs.png
+      categories: [R, R Package, Software]
+      description: R data package with prices, electric range, fuel economy, and other specifications for U.S. vehicles from model years 1984 to 2026.
     - title: vehicletrends.us
       path: https://vehicletrends.us/
       image: images/hex/vehicletrends.png
@@ -100,7 +105,7 @@ listing:
     - title: oica
       path: https://jhelvy.github.io/oica/
       image: images/hex/oica.png
-      categories: [R, Software]
+      categories: [R, R Package, Software]
       description: R data package with tidy formatted data on vehicle production and sales from the International Organization of Motor Vehicle Manufacturers.
     - title: magaScreener
       path: https://jhelvy.github.io/magaScreener/
@@ -119,7 +124,7 @@ listing:
     - title: splitKbCompare
       path: https://jhelvy.shinyapps.io/splitKbCompare/
       image: images/splitKbCompare.png
-      categories: [R, Software, Keyboards]
+      categories: [Software, Keyboards]
       description: Interactive R Shiny app for comparing layouts of different split mechanical keyboards. Built for the ergonomic keyboard community r/ErgoMechKeyboards.
     - title: Iris Rev 2
       path: https://github.com/jhelvy/iris-rev2/
